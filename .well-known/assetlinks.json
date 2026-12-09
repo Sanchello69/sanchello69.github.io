@@ -1,0 +1,20 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.kinggo.android",
+      "sha256_cert_fingerprints": [
+        "CB:16:CC:01:A5:D5:43:A2:12:05:EE:6F:F6:37:0E:97:ED:27:0B:83:23:E1:07:43:86:7E:F2:DA:32:B0:97:9A"
+      ]
+    },
+    "relation_extensions": {
+      "delegate_permission/common.handle_all_urls": {
+        "dynamic_app_link_components": [
+          {"/": "/KingGo-releases/oauth/callback/"},
+          {"/": "*", "exclude": true}
+        ]
+      }
+    }
+  }
+]
